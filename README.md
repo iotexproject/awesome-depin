@@ -160,6 +160,7 @@ Welcome to our [DePIN (Decentralized Physical Infrastructure Networks)](https://
 
 - [IoTeX](https://iotex.io)
 - [Eclipse](https://www.eclipse.builders)
+- [RustChain](https://rustchain.org) — Proof-of-Antiquity L1 that rewards vintage hardware; self-hostable nodes with a documented health endpoint.
 
 ## Analytics
 - [IOTA Watch](https://iotahome.site/en/projects) — Monitoring dashboard for distributed training and compute providers, with source-qualified status, activity and reported reward records.
