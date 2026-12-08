@@ -112,6 +112,7 @@ Welcome to our [DePIN (Decentralized Physical Infrastructure Networks)](https://
 - [Orogen](https://orogen.network)
 - [MLX Network](https://mlx.app)
 - [LibertAI](https://libertai.io)
+- [ORI Sovereign Garden](https://ori-sovereign-portal.chanathep-b.workers.dev/)
 
 #### Storage
 
