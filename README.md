@@ -155,6 +155,7 @@ Welcome to our [DePIN (Decentralized Physical Infrastructure Networks)](https://
 - [Hotspotty](https://hotspotty.net)
 - [Relay](https://www.relaywireless.com)
 - [Mycelium Testbed](https://myceliumnetworks.com)
+- [bittensor-delta-neutral-hedge](https://github.com/pjrpjr/bittensor-delta-neutral-hedge) - Zero-dependency Python toolkit for Bittensor dTAO 1:1 Hyperliquid TAO-PERP delta-neutral hedging and Finney RPC monitoring
 
 #### L1/L2
 
