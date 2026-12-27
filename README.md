@@ -160,9 +160,10 @@ Welcome to our [DePIN (Decentralized Physical Infrastructure Networks)](https://
 
 - [IoTeX](https://iotex.io)
 - [Eclipse](https://www.eclipse.builders)
+- [SYNTHOS Collective](https://www.ishamwilliamsblockchains.com)
 
 ## Analytics
-- [IOTA Watch](https://iotahome.site/en/projects) — Monitoring dashboard for distributed training and compute providers, with source-qualified status, activity and reported reward records.
+- [IOTA Watch](https://iotahome.site/en/projects) â€” Monitoring dashboard for distributed training and compute providers, with source-qualified status, activity and reported reward records.
 
 - [DePIN Pulse - revenue leaderboard](https://depinpulse.app/)
 - [1kx Onchain Revenue Dashboard (DePIN sector filter)](https://1kx.capital/onchain-revenue-dashboard)
@@ -177,9 +178,9 @@ Welcome to our [DePIN (Decentralized Physical Infrastructure Networks)](https://
 - [The DePIN Report 2025 (The Block Research; commissioned by io.net)](https://www.theblock.co/research/reports/state-of-depin-2025-360958)
 - [1kx: 2025 Onchain Revenue Report (DePIN fees and cross-sector comparison)](https://1kx.capital/writing/2025-onchain-revenue-report)
 - [Messari: The Crypto Theses 2026 (includes a DePIN chapter; free account required)](https://messari.io/report/the-crypto-theses-2026)
-- [Messari: DePIN Tokenomics Part 1 — Token Distribution Models and Incentive Mechanisms (2025; Enterprise)](https://messari.io/report/depin-tokenomics-part-1-token-distribution-models-incentive-mechanisms-token-trends-and-more)
-- [Messari: DePIN Tokenomics Part 2 — Finding the Right Balance for Token Rewards (2025; Enterprise)](https://messari.io/report/depin-tokenomics-part-2-finding-the-right-balance-for-depin-token-rewards)
-- [Messari: DePIN Tokenomics Part 3 — What Drives Valuations? (2025; Enterprise)](https://messari.io/report/depin-tokenomics-part-3-what-drives-valuations-drns-vs-prns-fundamentals-liquidity-premiums-scalability-and-more)
+- [Messari: DePIN Tokenomics Part 1 â€” Token Distribution Models and Incentive Mechanisms (2025; Enterprise)](https://messari.io/report/depin-tokenomics-part-1-token-distribution-models-incentive-mechanisms-token-trends-and-more)
+- [Messari: DePIN Tokenomics Part 2 â€” Finding the Right Balance for Token Rewards (2025; Enterprise)](https://messari.io/report/depin-tokenomics-part-2-finding-the-right-balance-for-depin-token-rewards)
+- [Messari: DePIN Tokenomics Part 3 â€” What Drives Valuations? (2025; Enterprise)](https://messari.io/report/depin-tokenomics-part-3-what-drives-valuations-drns-vs-prns-fundamentals-liquidity-premiums-scalability-and-more)
 - [A Survey of Decentralized Physical Infrastructure Networks, Research Directions, and Open Challenges (2026)](https://arxiv.org/abs/2609.02125)
 - [Decentralized Physical Infrastructure Networks (DePIN) Tokenomics (Frontiers in Blockchain, 2026)](https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2025.1644115/full)
 - [The Road to Decentralization: Optimal Coverage on DePIN (Finance Research Letters, 2026)](https://doi.org/10.1016/j.frl.2025.109115)
@@ -191,14 +192,14 @@ Welcome to our [DePIN (Decentralized Physical Infrastructure Networks)](https://
 ## Blogposts and Social Media
 
 - [EV3: Q2 2026 Investor Letter (DePIN postscript)](https://ev3.xyz/research/ev3-investor-letter-q2-26.pdf)
-- [CoinFund: The Dawn of DePIN — DIMO Investment Case Study (2024)](https://www.coinfund.io/insights/the-dawn-of-depin-leading-the-series-a-in-dimos-open-platform-for-car-apps)
+- [CoinFund: The Dawn of DePIN â€” DIMO Investment Case Study (2024)](https://www.coinfund.io/insights/the-dawn-of-depin-leading-the-series-a-in-dimos-open-platform-for-car-apps)
 - [Multicoin Capital: The Read Layer for Machine Intelligence (2026)](https://multicoin.capital/2026/09/29/the-read-layer-for-machine-intelligence/)
 - [Multicoin Capital: Internet Labor Markets (2026)](https://multicoin.capital/2026/03/10/internet-labor-markets/)
 - [a16z crypto: 6 Use Cases for DePIN (2025)](https://a16zcrypto.com/posts/article/6-use-cases-for-depin/)
 - [a16z crypto: Why DePIN Matters, and How to Make It Work (2025)](https://a16zcrypto.com/posts/listicles/why-depin-matters/)
 - [a16z crypto: Manipulated Signals in DePIN Protocols (2025)](https://a16zcrypto.com/posts/article/manipulated-signals-in-depin-protocols/)
-- [Variant: What We're Looking For in DePIN, Part 1 — Supply (2025)](https://variant.fund/articles/what-were-looking-for-in-depin-pt-1/)
-- [Variant: What We're Looking For in DePIN, Part 2 — Demand (2025)](https://variant.fund/articles/what-were-looking-for-in-depin-pt-2/)
+- [Variant: What We're Looking For in DePIN, Part 1 â€” Supply (2025)](https://variant.fund/articles/what-were-looking-for-in-depin-pt-1/)
+- [Variant: What We're Looking For in DePIN, Part 2 â€” Demand (2025)](https://variant.fund/articles/what-were-looking-for-in-depin-pt-2/)
 - [Syndica: Deep Dive into Solana DePIN, April 2026](https://blog.syndica.io/deep-dive-solana-depin-april-2026/)
 - [Helium: The Next Era of the Helium Network (2026)](https://www.helium.com/blog/the-next-era-of-the-helium-network)
 - [Connor Lovely](https://substack.com/@connorbuildsinpublic)
