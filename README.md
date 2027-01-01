@@ -163,6 +163,7 @@ Welcome to our [DePIN (Decentralized Physical Infrastructure Networks)](https://
 
 ## Analytics
 - [IOTA Watch](https://iotahome.site/en/projects) — Monitoring dashboard for distributed training and compute providers, with source-qualified status, activity and reported reward records.
+- [Inference Watch](https://inference.watch) — Live market-intelligence map tracking 55 decentralized AI inference networks across observed token volume, settled USD, protocol fees, and cross-venue model pricing.
 
 - [DePIN Pulse - revenue leaderboard](https://depinpulse.app/)
 - [1kx Onchain Revenue Dashboard (DePIN sector filter)](https://1kx.capital/onchain-revenue-dashboard)
